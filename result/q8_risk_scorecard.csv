@@ -1,0 +1,83 @@
+company,complaints,late_pct,relief_pct,volume_score,late_score,relief_score,risk_score,risk_band
+"Block, Inc.",15340,0.64,0.1,4,4,3,11,High
+MOHELA,7111,64.67,0.7,4,4,3,11,High
+"Shellpoint Partners, LLC",3661,23.76,0.0,4,4,3,11,High
+"Nelnet, Inc.",3386,0.09,0.0,4,3,4,11,High
+"ROBINHOOD MARKETS INC.",1712,3.33,0.0,3,4,4,11,High
+"Servicer under contract with Federal Student Aid",1493,100.00,0.0,3,4,4,11,High
+"EdFinancial Services",1408,1.21,0.0,3,4,4,11,High
+"SYNCHRONY FINANCIAL",10167,3.92,17.7,4,4,2,10,High
+"BANK OF AMERICA, NATIONAL ASSOCIATION",18381,0.69,37.5,4,4,1,9,Medium
+"TRUIST FINANCIAL CORPORATION",3870,0.08,12.0,4,3,2,9,Medium
+"Westlake Services, LLC",2018,0.00,0.0,3,2,4,9,Medium
+"Freedom Mortgage Company",1654,0.42,0.0,3,3,3,9,Medium
+"SELECT PORTFOLIO SERVICING, INC.",1109,0.09,0.0,2,3,4,9,Medium
+"Paramount GR Holdings, LLC",1047,0.19,0.0,2,3,4,9,Medium
+"FinCo Services Inc DBA Current",1030,23.98,4.4,2,4,3,9,Medium
+"Bridgecrest Acceptance Corporation",997,0.30,0.0,2,3,4,9,Medium
+"Netspend Corporation",778,0.64,0.0,1,4,4,9,Medium
+"Incomm Holdings Inc.",664,6.33,0.0,1,4,4,9,Medium
+"JPMORGAN CHASE & CO.",19442,0.00,15.6,4,2,2,8,Medium
+"WELLS FARGO & COMPANY",16827,0.01,18.3,4,2,2,8,Medium
+"Chime Financial Inc",11199,0.01,7.2,4,2,2,8,Medium
+"AMERICAN EXPRESS COMPANY",7165,0.47,23.5,4,3,1,8,Medium
+"GOLDMAN SACHS BANK USA",4103,0.07,21.1,4,3,1,8,Medium
+"Rocket Mortgage, LLC",3838,0.00,0.3,4,1,3,8,Medium
+"Affirm Holdings, Inc",3093,0.00,0.0,3,1,4,8,Medium
+"Maximus Federal Services, Inc.",2311,0.00,0.0,3,1,4,8,Medium
+"Ocwen Financial Corporation",1440,0.00,0.4,3,2,3,8,Medium
+"CREDIT ACCEPTANCE CORPORATION",1313,0.30,4.1,2,3,3,8,Medium
+"Early Warning Services, LLC",1269,0.00,0.0,2,2,4,8,Medium
+"Klarna AB",1213,5.36,12.8,2,4,2,8,Medium
+"CARRINGTON MORTGAGE SERVICES, LLC",1145,0.26,0.1,2,3,3,8,Medium
+"HYUNDAI CAPITAL AMERICA",986,0.00,0.0,2,2,4,8,Medium
+"TOYOTA MOTOR CREDIT CORPORATION",930,0.11,6.1,2,3,3,8,Medium
+"Exeter Finance, LLC.",806,0.12,0.0,1,3,4,8,Medium
+"United Shore Financial Services, LLC",614,1.14,0.8,1,4,3,8,Medium
+"MoneyLion Inc.",561,1.25,1.2,1,4,3,8,Medium
+"Self Financial Inc.",530,0.57,0.0,1,3,4,8,Medium
+"Global Lending Services LLC",529,0.76,1.3,1,4,3,8,Medium
+"Central Research Inc",518,0.19,0.0,1,3,4,8,Medium
+"CAPITAL ONE FINANCIAL CORPORATION",20394,0.00,17.5,4,1,2,7,Medium
+"CITIBANK, N.A.",16886,0.01,40.0,4,2,1,7,Medium
+"U.S. BANCORP",5766,0.00,26.3,4,2,1,7,Medium
+"Bread Financial Holdings, Inc.",3839,0.00,46.7,4,2,1,7,Medium
+"BARCLAYS BANK DELAWARE",2994,0.00,6.8,3,1,3,7,Medium
+"Experian Information Solutions Inc.",2143,0.00,10.7,3,2,2,7,Medium
+"HUNTINGTON NATIONAL BANK, THE",1908,0.47,44.6,3,3,1,7,Medium
+"PENNYMAC LOAN SERVICES, LLC.",1162,0.09,11.9,2,3,2,7,Medium
+"OneMain Finance Corporation",1139,0.00,6.6,2,2,3,7,Medium
+"CLGF Holdco 1, LLC",1136,0.09,16.0,2,3,2,7,Medium
+"Coinbase, Inc.",978,1.43,42.1,2,4,1,7,Medium
+"Selene Holdings LLC",961,0.00,0.0,2,2,3,7,Medium
+"LoanCare, LLC",898,0.00,0.0,2,2,3,7,Medium
+"Bilt Technologies, Inc.",656,17.23,12.2,1,4,2,7,Medium
+"AMERICAN HONDA FINANCE CORP",580,0.52,0.0,1,3,3,7,Medium
+"TransferWise Ltd",579,2.94,15.6,1,4,2,7,Medium
+"UPGRADE, INC.",557,0.18,5.9,1,3,3,7,Medium
+"CrossCountry Mortgage LLC",521,10.94,17.6,1,4,2,7,Medium
+"MORGAN STANLEY & CO. LLC",515,0.39,5.2,1,3,3,7,Medium
+"Paypal Holdings, Inc",13139,0.00,43.2,4,1,1,6,Low
+"NAVY FEDERAL CREDIT UNION",5859,0.00,30.2,4,1,1,6,Low
+"TD BANK US HOLDING COMPANY",3589,0.00,31.2,4,1,1,6,Low
+"PNC Bank N.A.",3261,0.00,12.2,3,1,2,6,Low
+"SOFI TECHNOLOGIES, INC.",3232,0.00,7.9,3,1,2,6,Low
+"ALLY FINANCIAL INC.",3120,0.00,15.0,3,1,2,6,Low
+"FIFTH THIRD FINANCIAL CORPORATION",2469,0.00,16.7,3,1,2,6,Low
+"UNITED SERVICES AUTOMOBILE ASSOCIATION",2368,0.00,16.5,3,1,2,6,Low
+"TRANSUNION INTERMEDIATE HOLDINGS, INC.",2115,0.00,54.3,3,2,1,6,Low
+"EQUIFAX, INC.",1804,0.00,37.6,3,2,1,6,Low
+"CITIZENS FINANCIAL GROUP, INC.",1674,0.00,22.3,3,2,1,6,Low
+"M&T BANK CORPORATION",1151,0.00,18.0,2,2,2,6,Low
+"REGIONS FINANCIAL CORPORATION",980,0.00,18.0,2,2,2,6,Low
+"Fidelity National Information Services, Inc. (FNIS)",660,0.00,0.0,1,1,4,6,Low
+"Credit Karma, LLC",636,1.57,39.1,1,4,1,6,Low
+"WESTERN UNION COMPANY, THE",623,0.00,0.0,1,1,4,6,Low
+"American Credit Acceptance, LLC",541,0.00,0.0,1,1,4,6,Low
+"SANTANDER HOLDINGS USA, INC.",3146,0.00,30.8,3,1,1,5,Low
+"BMO BANK NATIONAL ASSOCIATION",1165,0.00,32.4,2,2,1,5,Low
+"DISCOVER BANK",936,0.00,19.9,2,2,1,5,Low
+Comerica,972,0.00,67.6,2,1,1,4,Low
+"SLM CORPORATION",710,0.00,12.8,1,1,2,4,Low
+"Atlanticus Services Corporation",854,0.00,56.5,1,1,1,3,Low
+KEYCORP,798,0.00,34.5,1,1,1,3,Low
