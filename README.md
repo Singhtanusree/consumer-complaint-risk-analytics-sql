@@ -35,7 +35,7 @@ Full write-up: [findings.md](doc/findings.md)
 | 7 | Which companies had sudden spikes? | Moving average of previous 3 months |
 | 8 | Which companies are highest risk? | NTILE scoring, CASE WHEN bands |
 
-All queries are in the [sql](sql) folder. Query results are in the [results](results) folder.
+All queries are in the [sql](sql) folder. Query results are in the [result](result)folder.
 
 ## Limits
 - There are no customer counts, so I rank companies by number of complaints, not complaints per customer.
