@@ -5,7 +5,7 @@
 I analysed 324,223 consumer complaints from the US CFPB database in MySQL, covering 8 financial products from 1 Jan to 15 Dec 2026.
 
 ## What I found
-1. **A few companies get most of the complaints.** 59 of 2,236 companies account for 80% of all complaints. The top 3 alone hold 18%.
+1. **A few companies get most of the complaints.** 59 of 2,235 companies account for 80% of all complaints. The top 3 alone hold 18%.
 2. **Late replies are a few servicers' problem.** The industry late rate is 3.77%, but MOHELA is at 64.7% and Shellpoint Partners at 23.8%.
 3. **Relief varies a lot.** About 16.5% of closed complaints end with relief. Block, Nelnet and Robinhood are close to 0%, while Comerica is at 67.6%.
 4. **Each product has one main pain point.** For example, 58.6% of checking and savings complaints are about "Managing an account".
