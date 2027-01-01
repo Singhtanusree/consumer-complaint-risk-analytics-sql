@@ -9,7 +9,7 @@ I analysed 324,223 consumer complaints from the US CFPB database in MySQL, cover
 2. **Late replies are concentrated in a few companies.** The overall late rate is 3.77%, but MOHELA is at 64.7%, FinCo (Current) at 24.0% and Shellpoint Partners at 23.8%.
 3. **Relief varies a lot.** About 16.5% of closed complaints end with relief. Block, Nelnet and Robinhood are close to 0%, while Comerica is at 67.6%.
 4. **Each product has one main pain point.** For example, 58.6% of checking and savings complaints are about "Managing an account".
-5. **Risk scorecard.** Of 82 larger companies, 9 came out High risk. Being big does not automatically mean being risky.
+5. **Risk scorecard.** Of 82 companies with 500+ complaints, 8 came out High risk. Being big does not automatically mean being risky.
 
 Full write-up: [findings.md](doc/findings.md)
 
@@ -29,18 +29,13 @@ Full write-up: [findings.md](doc/findings.md)
 | 1 | Is the data clean? | Data audit: duplicates, blanks, wrong values |
 | 2 | How do complaints change month to month? | LAG, per-day rate |
 | 3 | Which companies get the most complaints? | Running total (Pareto) |
-| 4 | Who responds late? | Conditional counting, HAVING, CROSS JOIN |
+| 4 | Who responds late? | Conditional counting, HAVING|
 | 5 | Who gives relief? | Rates on closed complaints only |
 | 6 | What are the top issues per product? | DENSE_RANK with PARTITION BY |
 | 7 | Which companies had sudden spikes? | Moving average of previous 3 months |
 | 8 | Which companies are highest risk? | NTILE scoring, CASE WHEN bands |
 
 All queries are in the [sql](sql) folder. Query results are in the [results](results) folder.
-
-## How to run it
-1. Download the data from the CFPB website (filter to the 8 products and 2026). The site caps downloads at 100,000 rows, so I downloaded 4 parts.
-2. Run `sql/01_setup.sql`. Change the file paths in the `LOAD DATA` lines to where you saved the files.
-3. Run `sql/02_quality.sql`, then `sql/03_analysis.sql`.
 
 ## Limits
 - There are no customer counts, so I rank companies by number of complaints, not complaints per customer.
@@ -51,4 +46,4 @@ All queries are in the [sql](sql) folder. Query results are in the [results](res
 
 ## About me
 Tanushree Singh, BBA Business Analytics, BBDU Lucknow.
-linkdin: https://www.linkedin.com/in/tanushree-singh-17835b36b/ 
+LinkedIn: https://www.linkedin.com/in/tanushree-singh-17835b36b/
